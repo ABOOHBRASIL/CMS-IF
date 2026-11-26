@@ -1,0 +1,40 @@
+[
+  {
+    "playlistId": "PL-SP",
+    "name": "Playlist São Paulo",
+    "blockId": "DEFAULT",
+    "screenTagIds": [
+      "TAG-SP"
+    ],
+    "status": "active",
+    "items": [
+      {
+        "assetId": "AST-001",
+        "position": 1
+      },
+      {
+        "assetId": "AST-003",
+        "position": 2
+      }
+    ]
+  },
+  {
+    "playlistId": "PL-PR",
+    "name": "Playlist Paraná",
+    "blockId": "DEFAULT",
+    "screenIds": [
+      "SCR-003"
+    ],
+    "status": "active",
+    "items": [
+      {
+        "assetId": "AST-004",
+        "position": 1
+      },
+      {
+        "assetId": "AST-006",
+        "position": 2
+      }
+    ]
+  }
+]

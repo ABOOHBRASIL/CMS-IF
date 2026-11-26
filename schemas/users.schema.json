@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cms-if.example/schema/1.3.0/users.schema.json",
+  "title": "CMS-IF Users",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "userId",
+      "organizationId",
+      "name",
+      "email",
+      "role"
+    ],
+    "properties": {
+      "userId": {
+        "type": "string",
+        "minLength": 1
+      },
+      "organizationId": {
+        "type": "string",
+        "minLength": 1
+      },
+      "name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "email": {
+        "type": "string",
+        "format": "email"
+      },
+      "role": {
+        "type": "string",
+        "enum": [
+          "owner",
+          "admin",
+          "operator",
+          "viewer"
+        ]
+      },
+      "originalRole": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Role name in the source CMS, before mapping."
+      },
+      "locationIds": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uniqueItems": true
+      },
+      "screenIds": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uniqueItems": true
+      },
+      "active": {
+        "type": "boolean"
+      }
+    },
+    "patternProperties": {
+      "^x_": {}
+    },
+    "additionalProperties": false
+  }
+}

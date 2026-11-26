@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cms-if.example/schema/1.3.0/locations.schema.json",
+  "title": "CMS-IF Physical Locations",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "locationId",
+      "organizationId",
+      "name",
+      "address",
+      "city",
+      "state",
+      "country",
+      "latitude",
+      "longitude"
+    ],
+    "properties": {
+      "locationId": {
+        "type": "string",
+        "minLength": 1
+      },
+      "organizationId": {
+        "type": "string",
+        "minLength": 1
+      },
+      "name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "address": {
+        "type": "string",
+        "minLength": 1
+      },
+      "city": {
+        "type": "string",
+        "minLength": 1
+      },
+      "state": {
+        "type": "string",
+        "minLength": 1
+      },
+      "country": {
+        "type": "string",
+        "pattern": "^[A-Z]{2}$"
+      },
+      "postalCode": {
+        "type": "string"
+      },
+      "latitude": {
+        "type": "number",
+        "minimum": -90,
+        "maximum": 90
+      },
+      "longitude": {
+        "type": "number",
+        "minimum": -180,
+        "maximum": 180
+      },
+      "tagIds": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uniqueItems": true
+      }
+    },
+    "patternProperties": {
+      "^x_": {}
+    },
+    "additionalProperties": false
+  }
+}

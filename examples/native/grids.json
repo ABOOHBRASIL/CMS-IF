@@ -1,0 +1,45 @@
+[
+  {
+    "gridId": "GRD-PADRAO",
+    "organizationId": "ORG-001",
+    "name": "PADRÃO",
+    "description": "Loop com break, mídia local e dois requests programáticos",
+    "slots": [
+      {
+        "position": 1,
+        "blockId": "BLK-BREAK-1"
+      },
+      {
+        "position": 2,
+        "blockId": "BLK-BREAK-2"
+      },
+      {
+        "position": 3,
+        "blockId": "BLK-MIDIA-LOCAL"
+      },
+      {
+        "position": 4,
+        "blockId": "PROGRAMMATIC"
+      },
+      {
+        "position": 5,
+        "blockId": "PROGRAMMATIC"
+      }
+    ]
+  },
+  {
+    "gridId": "GRD-ELEVADOR",
+    "organizationId": "ORG-002",
+    "name": "ELEVADOR",
+    "slots": [
+      {
+        "position": 1,
+        "blockId": "BLK-MIDIA-LOCAL"
+      },
+      {
+        "position": 2,
+        "blockId": "PROGRAMMATIC"
+      }
+    ]
+  }
+]

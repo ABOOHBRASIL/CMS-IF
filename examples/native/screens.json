@@ -1,0 +1,55 @@
+[
+  {
+    "screenId": "SCR-001",
+    "locationId": "LOC-001",
+    "gridId": "GRD-PADRAO",
+    "name": "Painel Fachada",
+    "screenType": "led_panel",
+    "orientation": "landscape",
+    "resolutionWidth": 1920,
+    "resolutionHeight": 1080,
+    "width": 3.0,
+    "height": 1.7,
+    "unit": "m",
+    "status": "active",
+    "playerId": "PLY-001",
+    "tagIds": [
+      "TAG-SP"
+    ]
+  },
+  {
+    "screenId": "SCR-002",
+    "locationId": "LOC-001",
+    "gridId": "GRD-PADRAO",
+    "name": "Totem Entrada",
+    "screenType": "totem",
+    "orientation": "portrait",
+    "resolutionWidth": 1080,
+    "resolutionHeight": 1920,
+    "width": 55,
+    "height": 160,
+    "unit": "cm",
+    "status": "active",
+    "tagIds": [
+      "TAG-SP"
+    ]
+  },
+  {
+    "screenId": "SCR-003",
+    "locationId": "LOC-002",
+    "gridId": "GRD-ELEVADOR",
+    "name": "Tela Elevador Torre A",
+    "screenType": "elevator_display",
+    "orientation": "portrait",
+    "resolutionWidth": 1080,
+    "resolutionHeight": 1920,
+    "width": 60,
+    "height": 107,
+    "unit": "cm",
+    "status": "active",
+    "tagIds": [
+      "TAG-PR"
+    ],
+    "x_vendorZone": "torre-a"
+  }
+]

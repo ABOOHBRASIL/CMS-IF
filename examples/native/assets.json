@@ -1,0 +1,81 @@
+[
+  {
+    "assetId": "AST-001",
+    "organizationId": "ORG-001",
+    "fileName": "break-1-vinheta.mp4",
+    "mimeType": "video/mp4",
+    "storage": "package",
+    "uri": "media/ORG-001/2026-11/break-1-vinheta.mp4",
+    "durationSeconds": 5,
+    "width": 1920,
+    "height": 1080,
+    "fileSize": 1560,
+    "checksumSha256": "9cb6a4685ead883887229f6374d395ad3389fc105376b41ad6210f9c4144b4b9"
+  },
+  {
+    "assetId": "AST-002",
+    "organizationId": "ORG-001",
+    "fileName": "break-2-clima.mp4",
+    "mimeType": "video/mp4",
+    "storage": "package",
+    "uri": "media/ORG-001/2026-11/break-2-clima.mp4",
+    "durationSeconds": 10,
+    "width": 1920,
+    "height": 1080,
+    "fileSize": 1560,
+    "checksumSha256": "599936d6e38a8d8459384402b60ba58874310e8c0ee9e2fcdec8ff3b8993e058"
+  },
+  {
+    "assetId": "AST-003",
+    "organizationId": "ORG-001",
+    "fileName": "oferta-loja-sp.mp4",
+    "mimeType": "video/mp4",
+    "storage": "package",
+    "uri": "media/ORG-001/2026-11/oferta-loja-sp.mp4",
+    "durationSeconds": 15,
+    "width": 1920,
+    "height": 1080,
+    "fileSize": 1560,
+    "checksumSha256": "7b6cf4014d8a87b9ea4401ca9572c4cd82809026f0b7496d002071cdefecc4ec"
+  },
+  {
+    "assetId": "AST-004",
+    "organizationId": "ORG-002",
+    "fileName": "oferta-loja-pr.mp4",
+    "mimeType": "video/mp4",
+    "storage": "package",
+    "uri": "media/ORG-002/2026-11/oferta-loja-pr.mp4",
+    "durationSeconds": 15,
+    "width": 1920,
+    "height": 1080,
+    "fileSize": 1560,
+    "checksumSha256": "9e7a5fb726835db1524163b6d4dd3ca6f2f707fcf96495d70fd5d2f1345b89a5"
+  },
+  {
+    "assetId": "AST-005",
+    "organizationId": "ORG-001",
+    "fileName": "institucional-fallback.mp4",
+    "mimeType": "video/mp4",
+    "storage": "package",
+    "uri": "media/ORG-001/2026-10/institucional-fallback.mp4",
+    "durationSeconds": 15,
+    "width": 1920,
+    "height": 1080,
+    "fileSize": 1560,
+    "checksumSha256": "f2a9eacd38ec36b4e63e771b8830a8a54d52c19d1c67ac647ddeae61ec5d3ba0"
+  },
+  {
+    "assetId": "AST-006",
+    "organizationId": "ORG-002",
+    "fileName": "institucional.png",
+    "mimeType": "image/png",
+    "fileSize": 512000,
+    "storage": "external",
+    "uri": "https://cdn.example.org/midia/ORG-002/institucional.png",
+    "width": 1080,
+    "height": 1920,
+    "tagIds": [
+      "TAG-INSTITUCIONAL"
+    ]
+  }
+]

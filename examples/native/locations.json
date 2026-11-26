@@ -1,0 +1,31 @@
+[
+  {
+    "locationId": "LOC-001",
+    "organizationId": "ORG-001",
+    "name": "Unidade Centro",
+    "address": "Avenida Exemplo, 100",
+    "city": "São Paulo",
+    "state": "SP",
+    "country": "BR",
+    "postalCode": "01000-000",
+    "latitude": -23.55052,
+    "longitude": -46.633308,
+    "tagIds": [
+      "TAG-SP"
+    ]
+  },
+  {
+    "locationId": "LOC-002",
+    "organizationId": "ORG-002",
+    "name": "Shopping Exemplo",
+    "address": "Rua Demonstração, 200",
+    "city": "Curitiba",
+    "state": "PR",
+    "country": "BR",
+    "latitude": -25.4284,
+    "longitude": -49.2733,
+    "tagIds": [
+      "TAG-PR"
+    ]
+  }
+]

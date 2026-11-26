@@ -1,0 +1,70 @@
+[
+  {
+    "playlistId": "PL-BREAK-1",
+    "name": "Vinhetas",
+    "blockId": "BLK-BREAK-1",
+    "screenTagIds": [
+      "TAG-SP"
+    ],
+    "status": "active",
+    "items": [
+      {
+        "assetId": "AST-001",
+        "position": 1
+      }
+    ]
+  },
+  {
+    "playlistId": "PL-BREAK-2",
+    "name": "Clima e utilidade",
+    "blockId": "BLK-BREAK-2",
+    "screenTagIds": [
+      "TAG-SP"
+    ],
+    "status": "active",
+    "items": [
+      {
+        "assetId": "AST-002",
+        "position": 1
+      }
+    ]
+  },
+  {
+    "playlistId": "PL-LOCAL-SP",
+    "name": "Ofertas São Paulo",
+    "blockId": "BLK-MIDIA-LOCAL",
+    "screenTagIds": [
+      "TAG-SP"
+    ],
+    "status": "active",
+    "validFrom": "2026-11-24T00:00:00-03:00",
+    "validUntil": "2026-12-31T23:59:59-03:00",
+    "items": [
+      {
+        "assetId": "AST-003",
+        "position": 1,
+        "durationSeconds": 15
+      }
+    ]
+  },
+  {
+    "playlistId": "PL-LOCAL-PR",
+    "name": "Ofertas Paraná",
+    "blockId": "BLK-MIDIA-LOCAL",
+    "screenIds": [
+      "SCR-003"
+    ],
+    "status": "active",
+    "items": [
+      {
+        "assetId": "AST-004",
+        "position": 1
+      },
+      {
+        "assetId": "AST-006",
+        "position": 2,
+        "durationSeconds": 10
+      }
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+[
+  {
+    "gridId": "DEFAULT",
+    "organizationId": "ORG-001",
+    "name": "DEFAULT",
+    "slots": [
+      {
+        "position": 1,
+        "blockId": "DEFAULT"
+      }
+    ]
+  }
+]

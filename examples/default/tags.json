@@ -1,0 +1,19 @@
+[
+  {
+    "tagId": "TAG-SP",
+    "name": "Lojas SP",
+    "description": "Telas das lojas de São Paulo",
+    "category": "screen_group"
+  },
+  {
+    "tagId": "TAG-PR",
+    "name": "Lojas PR",
+    "description": "Telas das lojas do Paraná",
+    "category": "screen_group"
+  },
+  {
+    "tagId": "TAG-INSTITUCIONAL",
+    "name": "Institucional",
+    "category": "content"
+  }
+]

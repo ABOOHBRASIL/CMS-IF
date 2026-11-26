@@ -1,0 +1,15 @@
+[
+  {
+    "organizationId": "ORG-001",
+    "parentOrganizationId": null,
+    "legalName": "Rede Exemplo S.A.",
+    "tradeName": "Rede Exemplo",
+    "country": "BR"
+  },
+  {
+    "organizationId": "ORG-002",
+    "parentOrganizationId": "ORG-001",
+    "legalName": "Rede Exemplo Sul Ltda.",
+    "country": "BR"
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "packageVersion": "1.3.0",
+  "createdAt": "2026-11-26T10:00:00-03:00",
+  "publisherId": "ORG-001",
+  "gridMode": "default",
+  "files": {
+    "organizations": "organizations.json",
+    "locations": "locations.json",
+    "screens": "screens.json",
+    "users": "users.json",
+    "tags": "tags.json",
+    "assets": "assets.json",
+    "grids": "grids.json",
+    "blocks": "blocks.json",
+    "playlists": "playlists.json"
+  },
+  "checksum": {
+    "organizations": "48f5667719701fe763e73c02b75ce6d2e556b1c9cf69e503eec5359b69b3ad94",
+    "locations": "8ad511c9affe6a373ec0ed7dc67deabae4cbe3d1f2ce861ffe85e4168bed2f73",
+    "screens": "6cfd2e87eaa55c9828fc8f337c540426e03eeab04ef837cac93ec1a64cb4fe92",
+    "users": "f97dae8d3314ca1983cccd95a32a169e1fcd704a51bea89e802d08f111fe3fc7",
+    "tags": "0418dfa412b0a45d4a111bc07899d0e12d14d255e8012d32a5d2b21707f5c074",
+    "assets": "b34c14abed19096be1538328496b7ed257b0ede598a4977d3a5cb64cbb4e349d",
+    "grids": "431b1ffc9fd9bf810a4a77ac0cd57c3a23c0f5511120000f7c8ee9a8c355f792",
+    "blocks": "de96c70a6d73a7a9f1ec28495d702206d24ca344bbdea403ca19ce42543db9c2",
+    "playlists": "24b0848ee361f33747794441b1d86775422db3e2eb9a14dde9eb3568043355a6"
+  }
+}

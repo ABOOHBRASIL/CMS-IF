@@ -1,0 +1,135 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cms-if.example/schema/1.3.0/manifest.schema.json",
+  "title": "CMS-IF Package Manifest",
+  "type": "object",
+  "required": [
+    "packageVersion",
+    "createdAt",
+    "publisherId",
+    "gridMode",
+    "files"
+  ],
+  "properties": {
+    "packageVersion": {
+      "type": "string",
+      "const": "1.3.0"
+    },
+    "gridMode": {
+      "type": "string",
+      "enum": [
+        "native",
+        "default"
+      ],
+      "description": "native: the source CMS has grids and blocks. default: the CMS lacks the concept and the package uses the DEFAULT grid with the DEFAULT block."
+    },
+    "createdAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "publisherId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "files": {
+      "type": "object",
+      "required": [
+        "organizations",
+        "locations",
+        "screens",
+        "users",
+        "tags",
+        "assets",
+        "grids",
+        "blocks",
+        "playlists"
+      ],
+      "properties": {
+        "organizations": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^(?!/)(?![A-Za-z]:)(?!.*(^|/)\\.\\.(/|$))[^\\\\]+$"
+        },
+        "locations": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^(?!/)(?![A-Za-z]:)(?!.*(^|/)\\.\\.(/|$))[^\\\\]+$"
+        },
+        "screens": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^(?!/)(?![A-Za-z]:)(?!.*(^|/)\\.\\.(/|$))[^\\\\]+$"
+        },
+        "users": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^(?!/)(?![A-Za-z]:)(?!.*(^|/)\\.\\.(/|$))[^\\\\]+$"
+        },
+        "tags": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^(?!/)(?![A-Za-z]:)(?!.*(^|/)\\.\\.(/|$))[^\\\\]+$"
+        },
+        "assets": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^(?!/)(?![A-Za-z]:)(?!.*(^|/)\\.\\.(/|$))[^\\\\]+$"
+        },
+        "grids": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^(?!/)(?![A-Za-z]:)(?!.*(^|/)\\.\\.(/|$))[^\\\\]+$"
+        },
+        "blocks": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^(?!/)(?![A-Za-z]:)(?!.*(^|/)\\.\\.(/|$))[^\\\\]+$"
+        },
+        "playlists": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^(?!/)(?![A-Za-z]:)(?!.*(^|/)\\.\\.(/|$))[^\\\\]+$"
+        },
+        "inventory": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^(?!/)(?![A-Za-z]:)(?!.*(^|/)\\.\\.(/|$))[^\\\\]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "checksum": {
+      "type": "object",
+      "description": "Lowercase hexadecimal SHA-256 of the bytes of each file, as written. Keys match those of files. The manifest itself is not included.",
+      "propertyNames": {
+        "enum": [
+          "organizations",
+          "locations",
+          "screens",
+          "users",
+          "tags",
+          "assets",
+          "grids",
+          "blocks",
+          "playlists",
+          "inventory"
+        ]
+      },
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[a-f0-9]{64}$"
+      }
+    }
+  },
+  "patternProperties": {
+    "^x_": {}
+  },
+  "additionalProperties": false
+}

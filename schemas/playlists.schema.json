@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cms-if.example/schema/1.3.0/playlists.schema.json",
+  "title": "CMS-IF Block Playlists",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "playlistId",
+      "name",
+      "blockId",
+      "items",
+      "status"
+    ],
+    "properties": {
+      "playlistId": {
+        "type": "string",
+        "minLength": 1
+      },
+      "name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "blockId": {
+        "type": "string",
+        "minLength": 1,
+        "not": {
+          "const": "PROGRAMMATIC"
+        },
+        "description": "Grid block fed by this playlist. Never the PROGRAMMATIC block, which carries no media."
+      },
+      "screenIds": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uniqueItems": true,
+        "description": "Screens where the playlist applies."
+      },
+      "screenTagIds": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uniqueItems": true,
+        "description": "Screen tags; the playlist applies to every screen that has at least one of these tags."
+      },
+      "status": {
+        "type": "string",
+        "enum": [
+          "active",
+          "inactive",
+          "draft"
+        ]
+      },
+      "validFrom": {
+        "type": "string",
+        "format": "date-time"
+      },
+      "validUntil": {
+        "type": "string",
+        "format": "date-time"
+      },
+      "items": {
+        "type": "array",
+        "description": "Block media in rotation order. Does not record confirmation of playback.",
+        "items": {
+          "type": "object",
+          "required": [
+            "assetId",
+            "position"
+          ],
+          "properties": {
+            "assetId": {
+              "type": "string",
+              "minLength": 1
+            },
+            "position": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "durationSeconds": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            }
+          },
+          "patternProperties": {
+            "^x_": {}
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    "patternProperties": {
+      "^x_": {}
+    },
+    "additionalProperties": false,
+    "anyOf": [
+      {
+        "required": [
+          "screenIds"
+        ],
+        "properties": {
+          "screenIds": {
+            "minItems": 1
+          }
+        }
+      },
+      {
+        "required": [
+          "screenTagIds"
+        ],
+        "properties": {
+          "screenTagIds": {
+            "minItems": 1
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "userId": "USR-001",
+    "organizationId": "ORG-001",
+    "name": "Operador Exemplo",
+    "email": "operador@example.org",
+    "role": "operator",
+    "originalRole": "Programador de Conteúdo",
+    "locationIds": [
+      "LOC-001"
+    ],
+    "active": true
+  },
+  {
+    "userId": "USR-002",
+    "organizationId": "ORG-002",
+    "name": "Gestora Exemplo",
+    "email": "gestora@example.org",
+    "role": "admin",
+    "originalRole": "Supervisor Regional",
+    "active": true
+  }
+]

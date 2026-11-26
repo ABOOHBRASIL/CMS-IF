@@ -1,0 +1,19 @@
+[
+  {
+    "inventoryId": "INV-001",
+    "screenId": "SCR-001",
+    "commercialName": "Painel Fachada, plano mensal",
+    "loopDurationSeconds": 60,
+    "spotDurationSeconds": 15,
+    "basePrice": 15000,
+    "currency": "BRL",
+    "priceModel": "monthly"
+  },
+  {
+    "inventoryId": "INV-002",
+    "screenId": "SCR-003",
+    "commercialName": "Elevadores Torre A",
+    "loopDurationSeconds": 60,
+    "spotDurationSeconds": 10
+  }
+]

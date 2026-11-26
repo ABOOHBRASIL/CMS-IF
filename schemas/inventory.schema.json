@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cms-if.example/schema/1.3.0/inventory.schema.json",
+  "title": "CMS-IF Optional Physical Screen Commercial Inventory",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "inventoryId",
+      "screenId",
+      "commercialName"
+    ],
+    "properties": {
+      "inventoryId": {
+        "type": "string",
+        "minLength": 1
+      },
+      "screenId": {
+        "type": "string",
+        "minLength": 1
+      },
+      "commercialName": {
+        "type": "string",
+        "minLength": 1
+      },
+      "loopDurationSeconds": {
+        "type": "number",
+        "exclusiveMinimum": 0
+      },
+      "spotDurationSeconds": {
+        "type": "number",
+        "exclusiveMinimum": 0
+      },
+      "basePrice": {
+        "type": "number",
+        "minimum": 0
+      },
+      "currency": {
+        "type": "string",
+        "pattern": "^[A-Z]{3}$"
+      },
+      "priceModel": {
+        "type": "string",
+        "enum": [
+          "loop",
+          "daily",
+          "weekly",
+          "monthly"
+        ]
+      },
+      "tagIds": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uniqueItems": true
+      }
+    },
+    "patternProperties": {
+      "^x_": {}
+    },
+    "additionalProperties": false,
+    "dependentRequired": {
+      "basePrice": [
+        "currency",
+        "priceModel"
+      ]
+    }
+  }
+}

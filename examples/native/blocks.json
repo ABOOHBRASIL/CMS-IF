@@ -1,0 +1,31 @@
+[
+  {
+    "blockId": "BLK-BREAK-1",
+    "organizationId": "ORG-001",
+    "name": "BREAK 1",
+    "blockType": "content",
+    "slotDurationSeconds": 5
+  },
+  {
+    "blockId": "BLK-BREAK-2",
+    "organizationId": "ORG-001",
+    "name": "BREAK 2",
+    "blockType": "content",
+    "slotDurationSeconds": 10
+  },
+  {
+    "blockId": "BLK-MIDIA-LOCAL",
+    "organizationId": "ORG-001",
+    "name": "MIDIA LOCAL",
+    "blockType": "content",
+    "slotDurationSeconds": 15
+  },
+  {
+    "blockId": "PROGRAMMATIC",
+    "organizationId": "ORG-001",
+    "name": "PROGRAMMATIC",
+    "blockType": "programmatic",
+    "slotDurationSeconds": 15,
+    "description": "Cada ocorrência na grade gera um request ao ad server da SSP"
+  }
+]
