@@ -2,7 +2,9 @@
 
 **[English](README.md)** · **[Português](README.pt-BR.md)** · **[Español](README.es.md)**
 
-Open interchange format for Digital Signage and DOOH CMS data. An ABOOH recommended guideline.
+Open interchange format for **DOOH CMS** data (Digital Out of Home). An ABOOH recommended guideline.
+
+> **Scope:** CMS-IF is exclusively for DOOH CMSs, the systems that manage networks of physical digital screens used by publishers to display media and advertising. It is not intended for CMSs from other segments.
 
 CMS-IF lets a DOOH publisher export the complete data of a screen network (organizations, locations, screens, users, media, grids, blocks and playlists) from one CMS and import it into any compatible CMS. Publishers gain freedom of choice; compatible CMSs gain credibility.
 

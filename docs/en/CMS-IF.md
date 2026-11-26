@@ -5,6 +5,7 @@
 **Date:** November 26, 2026
 **Authors:** Christian Pinheiro, Director of Technology at ABOOH (author); Luiz Patriani (coauthor)
 **Nature:** ABOOH recommended guideline, with voluntary and gradual adoption
+**Scope:** exclusively for DOOH (Digital Out of Home) CMSs
 **Status:** technical decisions made by the authors; formal approval of the version rests with the ABOOH Board.
 
 > This document is also available in Portuguese (`docs/pt-BR/CMS-IF.md`) and Spanish (`docs/es/CMS-IF.md`). The three versions have the same content.
@@ -13,7 +14,7 @@
 
 ## 1. Summary
 
-CMS-IF is a data export format for Digital Signage CMSs, focused on backup, preservation, portability and information governance for the publisher. It covers only physical digital screens managed by a CMS. It is not a CMS, an ad server, a delivery protocol or an execution log.
+CMS-IF is a data export format **specific to DOOH CMSs** (Digital Out of Home), that is, the systems that manage networks of physical digital screens used by publishers to display media and advertising in out of home environments. Its focus is backup, preservation, portability and information governance for the publisher. The standard is not intended for CMSs from other segments nor for digital signage uses without a DOOH media purpose. It is also not a CMS, an ad server, a delivery protocol or an execution log.
 
 A package is a folder with the manifest, nine required files and one optional commercial inventory file, all in UTF-8 JSON and described by JSON Schema Draft 2020-12. Media files can be stored inside the package, in subfolders of `media/`, or at an external URI.
 
@@ -50,6 +51,8 @@ A package is a folder with the manifest, nine required files and one optional co
 | Language | Fields and values in English. Official documentation in Portuguese, English and Spanish, with the same content. |
 
 ## 3. Scope
+
+CMS-IF applies **exclusively to DOOH CMSs**.
 
 **Includes:** organizations and hierarchy, georeferenced physical locations, physical digital screens, users and roles (without credentials), tags, asset metadata, grids, blocks, declared playlists, optional commercial inventory and package metadata.
 
@@ -257,6 +260,7 @@ This is not equivalent to approval by ABOOH nor to tests with real exports from 
 - `playlists.blockId` does not accept `PROGRAMMATIC`.
 - Removed the proposal of a fallback playlist in the programmatic block.
 - Validator: reports the number of programmatic requests per loop for each grid.
+- Scope made explicit: CMS-IF is exclusively for DOOH CMSs.
 - Official documentation in Portuguese, English and Spanish; schema descriptions in English; validator with messages in the three languages (`--lang`).
 
 **1.2.0 (2026-11-26)**
@@ -285,7 +289,7 @@ This is not equivalent to approval by ABOOH nor to tests with real exports from 
 ## 12. Glossary
 
 - **CMS:** content management system.
-- **CMS-IF:** CMS Interchange Format, interchange format for CMS data.
+- **CMS-IF:** CMS Interchange Format, interchange format for DOOH CMS data.
 - **DOOH:** Digital Out of Home, digital media in physical environments outside the home.
 - **Publisher:** organization responsible for the inventory and the exported data.
 - **Grid:** ordered sequence of blocks that forms the loop of a screen.
@@ -572,7 +576,7 @@ This is not equivalent to approval by ABOOH nor to tests with real exports from 
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://cms-if.example/schema/1.3.0/screens.schema.json",
-  "title": "CMS-IF Physical Digital Signage Screens",
+  "title": "CMS-IF Physical DOOH Screens",
   "type": "array",
   "items": {
     "type": "object",

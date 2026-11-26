@@ -91,7 +91,7 @@ write("locations.schema.json", "CMS-IF Physical Locations", array_of(obj(
 
 SCREEN_TYPES = ["led_panel", "lcd_display", "totem", "video_wall", "kiosk_display",
                 "outdoor_billboard", "elevator_display", "menu_board", "wayfinding", "other"]
-write("screens.schema.json", "CMS-IF Physical Digital Signage Screens", array_of(obj(
+write("screens.schema.json", "CMS-IF Physical DOOH Screens", array_of(obj(
     ["screenId", "locationId", "gridId", "name", "screenType", "status", "width", "height", "unit"],
     {
         "screenId": ID,

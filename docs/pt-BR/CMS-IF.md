@@ -5,6 +5,7 @@
 **Data:** 26 de novembro de 2026
 **Autores:** Christian Pinheiro, Diretor de Tecnologia da ABOOH (autor); Luiz Patriani (coautor)
 **Natureza:** guideline recomendado da ABOOH, de adoção voluntária e gradual
+**Escopo:** exclusivo para CMS de DOOH (Digital Out of Home)
 **Status:** decisões técnicas tomadas pelos autores; aprovação formal da versão cabe à Diretoria da ABOOH.
 
 > Este documento também está disponível em inglês (`docs/en/CMS-IF.md`) e espanhol (`docs/es/CMS-IF.md`).
@@ -13,7 +14,7 @@
 
 ## 1. Resumo
 
-O CMS-IF é um formato de exportação de dados de CMS de Digital Signage, com foco em backup, preservação, portabilidade e governança informacional do publisher. Ele cobre somente telas digitais físicas administradas por CMS. Não é CMS, ad server, protocolo de entrega nem registro de execução.
+O CMS-IF é um formato de exportação de dados **específico para CMS de DOOH** (Digital Out of Home), ou seja, os sistemas que gerenciam redes de telas digitais físicas usadas por publishers para exibir mídia e publicidade em ambientes fora de casa. O foco é backup, preservação, portabilidade e governança informacional do publisher. O padrão não se destina a CMS de outros segmentos nem a usos de sinalização digital sem finalidade de mídia DOOH. Também não é CMS, ad server, protocolo de entrega nem registro de execução.
 
 O pacote é uma pasta com o manifesto, nove arquivos obrigatórios e um arquivo opcional de inventário comercial, todos em JSON UTF-8 e descritos por JSON Schema Draft 2020-12. As mídias podem ir dentro do pacote, em subpastas de `media/`, ou ficar em URI externa.
 
@@ -50,6 +51,8 @@ O pacote é uma pasta com o manifesto, nove arquivos obrigatórios e um arquivo 
 | Idioma | Campos e valores em inglês. Documentação oficial em português, inglês e espanhol, com o mesmo conteúdo. |
 
 ## 3. Escopo
+
+O CMS-IF se aplica **exclusivamente a CMS de DOOH**.
 
 **Inclui:** organizações e hierarquia, locais físicos georreferenciados, telas digitais físicas, usuários e papéis (sem credenciais), tags, metadados de assets, grades, blocos, playlists declaradas, inventário comercial opcional e metadados do pacote.
 
@@ -257,6 +260,7 @@ Isso não equivale à aprovação pela ABOOH nem a testes com exportações reai
 - `playlists.blockId` não aceita `PROGRAMMATIC`.
 - Removida a proposta de playlist de fallback em bloco programático.
 - Validador: informa o número de requests programáticos por loop de cada grade.
+- Escopo explicitado: o CMS-IF é exclusivo para CMS de DOOH.
 - Documentação oficial em português, inglês e espanhol; descrições dos schemas em inglês; validador com mensagens nos três idiomas (`--lang`).
 
 **1.2.0 (26/11/2026)**
@@ -285,7 +289,7 @@ Isso não equivale à aprovação pela ABOOH nem a testes com exportações reai
 ## 12. Glossário
 
 - **CMS:** sistema de gerenciamento de conteúdo.
-- **CMS-IF:** CMS Interchange Format, formato de intercâmbio de dados de CMS.
+- **CMS-IF:** CMS Interchange Format, formato de intercâmbio de dados de CMS de DOOH.
 - **DOOH:** Digital Out of Home, mídia digital em ambientes físicos fora de casa.
 - **Publisher:** organização responsável pelo inventário e pelos dados exportados.
 - **Grade:** sequência ordenada de blocos que forma o loop de uma tela.
@@ -572,7 +576,7 @@ Isso não equivale à aprovação pela ABOOH nem a testes com exportações reai
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://cms-if.example/schema/1.3.0/screens.schema.json",
-  "title": "CMS-IF Physical Digital Signage Screens",
+  "title": "CMS-IF Physical DOOH Screens",
   "type": "array",
   "items": {
     "type": "object",
